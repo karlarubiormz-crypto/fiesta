@@ -1,0 +1,6 @@
+lista de compras
+1.bacacho
+2.botanas
+3.vasos
+4.pizza
+5.hielos
