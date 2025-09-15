@@ -4,3 +4,9 @@ lista de compras
 3.vasos
 4.pizza
 5.hielos
+6.platos
+7.juegos de mesa
+8.refrescos
+
+Lugar casa de Virginia 
+
