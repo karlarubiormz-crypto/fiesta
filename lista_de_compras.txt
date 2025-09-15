@@ -7,6 +7,7 @@ lista de compras
 6.platos
 7.juegos de mesa
 8.refrescos
+9.cervezas
 
 Lugar casa de Abigali
 Fecha 15 de semptiembre del 2025 a las 20:00 
